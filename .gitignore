@@ -3,3 +3,5 @@ address.py
 __pycache__/
 *.pyc
 .vscode/
+
+.env
